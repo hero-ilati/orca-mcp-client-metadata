@@ -1,0 +1,19 @@
+{
+  "client_id": "https://hero-ilati.github.io/orca-mcp-client-metadata/elevenlabs.json",
+  "client_name": "Orca ElevenLabs MCP",
+  "client_uri": "https://hero-ilati.github.io/orca-mcp-client-metadata/",
+  "redirect_uris": [
+    "http://127.0.0.1:19481/oauth/callback",
+    "http://localhost:19481/oauth/callback",
+    "http://127.0.0.1/oauth/callback",
+    "http://localhost/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
